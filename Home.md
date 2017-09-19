@@ -10,4 +10,6 @@ _Thank You ~ Demonhunter8878_
 
 **Demonhunter8878 Youtube Channel:** https://www.youtube.com/channel/UCQzqzsyxYcX4ne8VKQ40HwA?view_as=subscriber
 
+**Demonhunter8878 Paypal:** https://www.paypal.me/Demonhunter887
+
 **FiveM|Garry's Mod Discord:** https://discord.gg/ebCDcT2
