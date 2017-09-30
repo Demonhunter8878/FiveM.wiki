@@ -4,6 +4,10 @@ _Hello, everyone I am the Developer for the FiveM Gamemode. This FiveM is for Ga
 
 _Thank You ~ Demonhunter8878_
 
+**FiveM|Garry's Mod Website:** https://demonhunter8878.wixsite.com/fivem
+
+**FiveM|Garry's Mod Discord:** https://discord.gg/ebCDcT2
+
 **Demonhunter8878 Email:** cooldudegabe16@gmail.com
 
 **Demonhunter8878 Steam Profile:** http://steamcommunity.com/id/Demonhunter8878/\
@@ -11,7 +15,3 @@ _Thank You ~ Demonhunter8878_
 **Demonhunter8878 Youtube Channel:** https://www.youtube.com/channel/UCQzqzsyxYcX4ne8VKQ40HwA?view_as=subscriber
 
 **Demonhunter8878 Paypal:** https://www.paypal.me/Demonhunter887
-
-**FiveM|Garry's Mod Discord:** https://discord.gg/ebCDcT2
-
-**FiveM|Garry's Mod Website:** https://demonhunter8878.wixsite.com/fivem
