@@ -1,6 +1,6 @@
 _Welcome to the FiveM wiki!_
 
-_Hello everyone, FiveM is a multiplayer of Grand Theft Auto and I know some of the people can't run Grand Theft Auto so I have made a FiveM for Garry's Mod. I am NOT the Developer for FiveM for Grand Theft Auto I am the Developer for FiveM for Garry's Mod. So as what I am telling you if you mess with the Gamemode it is NOT the Developer responsibility!! If I was you I would NOT touch the Gamemode it self or when we have a UpDate you will not get that UpDate because the Gamemode is messed up. I advise you to read the instruction on how to put the Gamemode in your server. I am warning you that you must NOT have your server called FiveM you may have it put in the title but CANNOT have the server name called FiveM it self. The original server for FiveM is ZeroX-RP!! If you have any question please contact me. Have fun with the Gamemode and it is NOT fully finish their is way more UpDates coming out!! This Gamemode is using some of the DarkRP Gamemode files. We are still working on this Gamemode. Next UpDate I will hope I have the custom jobs done and put up for everyone. Thank You for buying the FiveM Gamemode! I hope you all like it! If have any problems please message us!!!_
+_Hello, everyone I am the Developer for the FiveM Gamemode. This FiveM is for Garry's Mod. I have decide to make this Gamemode because the original FiveM is a multiplayer for Grand Theft Auto 5. I decided to make a FiveM Gamemode for Garry's Mod is because some people can't run or but Grand Theft Auto so I made a FiveM for Garry's Mod. As a Developer we are still in the process of developing this Gamemode. We are going to be getting a lot of UpDates daily hopefully just until we got a lot of stuff done for the Gamemode. If you steal our files that is copyright and you will be punish for that. All the Developers work their butt off working on these files and we don't want people stealing it. You can NOT have your server title as FiveM, you can have it in your title but you can NOT be called FiveM or your server will be shut down. Make sure you do NOT edit the files it self or your will mess it up and might now even get a UpDate due to the files being messed up. We all hope you have a great time with our files. If you have and question may contact us or join our Discord._
 
 _Thank You ~ Demonhunter8878_
 
@@ -13,3 +13,5 @@ _Thank You ~ Demonhunter8878_
 **Demonhunter8878 Paypal:** https://www.paypal.me/Demonhunter887
 
 **FiveM|Garry's Mod Discord:** https://discord.gg/ebCDcT2
+
+**FiveM|Garry's Mod Website:** https://demonhunter8878.wixsite.com/fivem
